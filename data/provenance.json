@@ -1,0 +1,138 @@
+{
+  "cohort": {
+    "date_interpretation": "Source inspection dates are local floating timestamps; no UTC conversion is applied.",
+    "end_exclusive": "2026-01-01T00:00:00",
+    "maximum_cohort_rows": 50000,
+    "order": "inspection_id ASC",
+    "page_count": 10,
+    "requested_page_size": 2000,
+    "selection": "Every source record in calendar year 2025, with no result/type/facility sampling.",
+    "start_inclusive": "2025-01-01T00:00:00"
+  },
+  "count_after": 19205,
+  "count_before": 19205,
+  "count_query_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=count%28%2A%29&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27",
+  "dataset_id": "4ijn-s7e5",
+  "dataset_title": "Food Inspections",
+  "fields": [
+    "inspection_id",
+    "dba_name",
+    "aka_name",
+    "license_",
+    "facility_type",
+    "risk",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "inspection_date",
+    "inspection_type",
+    "results",
+    "violations"
+  ],
+  "files": {
+    "inspections.json.gz": {
+      "bytes": 4045340,
+      "decompressed_bytes": 23023348,
+      "decompressed_sha256": "7d524a642362659e1c19b065a8c6c4c4d7a54986671b46ad231da639e1e60bcd",
+      "meaning": "Canonical JSON concatenation of the source pages; original keys and values preserved; gzip mtime=0",
+      "sha256": "b919041d39573eb2c28203682f6129b7d1fc5eef4baed92c64aded9cbe34a883"
+    },
+    "source_metadata.json": {
+      "bytes": 38946,
+      "meaning": "Exact source metadata response fetched before the data",
+      "sha256": "bd3a9194ad5f52ef5fc32b373d70d336fe9cdfdd809fa3860db9c27aae2dc3b8"
+    },
+    "source_pages.json.gz": {
+      "bytes": 4026506,
+      "decompressed_bytes": 22431354,
+      "decompressed_sha256": "9f26d67c86709cc3ad41d20f986e6a9efc51a8e89b0b7325313b8222d0f5771b",
+      "meaning": "Exact selected-field API page response bytes retained as UTF-8 strings, with each page URL/count/hash",
+      "sha256": "d4c27a8fba8fe6aeca3be18dccb2370781b0ba40df79c1da681159be89031e8f"
+    }
+  },
+  "metadata_url": "https://data.cityofchicago.org/api/views/4ijn-s7e5.json",
+  "publisher": "City of Chicago, Department of Public Health",
+  "query_urls": [
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=0",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=2000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=4000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=6000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=8000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=10000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=12000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=14000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=16000",
+    "https://data.cityofchicago.org/resource/4ijn-s7e5.json?%24select=inspection_id%2Cdba_name%2Caka_name%2Clicense_%2Cfacility_type%2Crisk%2Caddress%2Ccity%2Cstate%2Czip%2Cinspection_date%2Cinspection_type%2Cresults%2Cviolations&%24where=inspection_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+inspection_date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=inspection_id+ASC&%24limit=2000&%24offset=18000"
+  ],
+  "retrieval_completed_at_utc": "2026-12-06T20:29:42+00:00",
+  "retrieval_started_at_utc": "2026-12-06T20:27:38+00:00",
+  "rows_updated_at_after": 1796552086,
+  "rows_updated_at_before": 1796552086,
+  "schema_version": 1,
+  "snapshot_consistency": "Count and dataset rowsUpdatedAt were unchanged around the fetch; this is not a provider-guaranteed transactional snapshot.",
+  "source_limitations": [
+    "Records reflect findings reported at the time of the inspection, not current establishment conditions.",
+    "The City warns that duplicate inspection reports may remain; unique inspection IDs do not prove unique real-world visits.",
+    "Non-adjudicated outcomes such as Out of Business and No Entry remain included and are not recoded as passes or failures.",
+    "The 2025 cohort excludes earlier/later history and all records lacking a date qualifying for the source query.",
+    "No customer, service-job, inspection, outcome, or violation values are fabricated."
+  ],
+  "source_rows_updated_at_utc": "2026-12-06T10:14:46+00:00",
+  "source_terms": {
+    "metadata_license_id": "SEE_TERMS_OF_USE",
+    "metadata_license_label": "See Terms of Use",
+    "official_city_terms_copy_url": "https://webapps1.chicago.gov/ChicagoTif/disclaimer.html",
+    "portal_terms_url": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+    "required_application_notice": "This site provides applications using data that has been modified for use from its original source, www.cityofchicago.org, the official website of the City of Chicago. The City of Chicago makes no claims as to the content, accuracy, timeliness, or completeness of any of the data provided at this site. The data provided at this site is subject to change at any time. It is understood that the data provided at this site is being used at one's own risk.",
+    "verification_note": "The portal footer links the City data-disclaimer page. Its canonical page could not be fetched in this environment; the same City-hosted data-use notice and terms were read at the official Chicago TIF disclaimer URL. No ODbL, public-domain, or software-license claim is made for source records."
+  },
+  "source_url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
+  "summary": {
+    "adjudicated_outcome_count": 16060,
+    "first_inspection_date": "2025-01-02",
+    "last_inspection_date": "2025-12-31",
+    "missing_or_blank_fields": {
+      "address": 0,
+      "aka_name": 10,
+      "city": 22,
+      "dba_name": 0,
+      "facility_type": 84,
+      "inspection_date": 0,
+      "inspection_id": 0,
+      "inspection_type": 0,
+      "license_": 1,
+      "results": 0,
+      "risk": 6,
+      "state": 14,
+      "violations": 6186,
+      "zip": 2
+    },
+    "monthly_counts": {
+      "2025-01": 1600,
+      "2025-02": 1506,
+      "2025-03": 1802,
+      "2025-04": 1876,
+      "2025-05": 1666,
+      "2025-06": 1475,
+      "2025-07": 1678,
+      "2025-08": 1498,
+      "2025-09": 1529,
+      "2025-10": 1740,
+      "2025-11": 1364,
+      "2025-12": 1471
+    },
+    "other_outcome_count": 3145,
+    "record_count": 19205,
+    "result_counts": {
+      "Business Not Located": 2,
+      "Fail": 3391,
+      "No Entry": 1415,
+      "Not Ready": 444,
+      "Out of Business": 1284,
+      "Pass": 10388,
+      "Pass w/ Conditions": 2281
+    },
+    "unique_inspection_ids": 19205
+  }
+}
