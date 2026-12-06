@@ -1,0 +1,1341 @@
+{
+  "analysis_type": "Descriptive analysis of actual recorded inspection events; no synthetic business activity",
+  "cohort": {
+    "date_field": "inspection_date",
+    "end_date": "2025-12-31",
+    "event_count": 19205,
+    "start_date": "2025-01-01"
+  },
+  "definitions": {
+    "assessed_outcomes": [
+      "Fail",
+      "Pass",
+      "Pass w/ Conditions"
+    ],
+    "comparison_threshold": "Facility/risk comparison rows require at least 20 assessed events by default",
+    "failure_rate": "Fail / (Pass + Pass w/ Conditions + Fail) * 100; null when the denominator is zero",
+    "other_outcomes": "All source outcomes outside the three assessed outcomes remain in event totals and are reported separately",
+    "record_group": "Documented license-plus-location grouping for this snapshot; not a verified legal business identity",
+    "violation_frequency": "Distinct inspections containing a code, with occurrence counts retained separately"
+  },
+  "join_fanout": {
+    "coded_occurrences": 57012,
+    "distinct_inspection_ids": 19205,
+    "extra_join_rows": 43993,
+    "inspection_events": 19205,
+    "inspections_with_coded_occurrence": 13019,
+    "join_rows_per_inspection": 3.2907055454308773,
+    "left_join_rows": 63198
+  },
+  "limitations": [
+    "Inspection outcomes describe findings at the recorded inspection time, not current conditions or a recommendation to visit an establishment.",
+    "Inspections are operational observations, not a randomized sample of every establishment or every day.",
+    "Recorded risk classifications are source attributes, not predictions made by this project.",
+    "Potential duplicate source reports are flagged and retained; a matching group/date/type/result is not proof of duplication.",
+    "Group histories cover only the captured 2025 cohort, and conservative grouping may split records that belong to the same real establishment.",
+    "Observed frequencies are descriptive; they do not establish causes, regulatory priority, future outcomes, or program impact."
+  ],
+  "overview": {
+    "assessed": 16060,
+    "comparison_min_count": 20,
+    "conditional": 2281,
+    "facility_types": [
+      {
+        "assessed": 11426,
+        "fail": 2423,
+        "fail_rate": 21.206021,
+        "label": "Restaurant",
+        "total": 13865
+      },
+      {
+        "assessed": 1397,
+        "fail": 325,
+        "fail_rate": 23.264137,
+        "label": "Grocery Store",
+        "total": 1718
+      },
+      {
+        "assessed": 1076,
+        "fail": 259,
+        "fail_rate": 24.070632,
+        "label": "School",
+        "total": 1106
+      },
+      {
+        "assessed": 618,
+        "fail": 89,
+        "fail_rate": 14.401294,
+        "label": "Children's Services Facility",
+        "total": 679
+      },
+      {
+        "assessed": 236,
+        "fail": 51,
+        "fail_rate": 21.610169,
+        "label": "Bakery",
+        "total": 274
+      },
+      {
+        "assessed": 243,
+        "fail": 44,
+        "fail_rate": 18.106996,
+        "label": "Daycare Above and Under 2 Years",
+        "total": 270
+      },
+      {
+        "assessed": 178,
+        "fail": 39,
+        "fail_rate": 21.910112,
+        "label": "Long Term Care",
+        "total": 194
+      },
+      {
+        "assessed": 128,
+        "fail": 29,
+        "fail_rate": 22.65625,
+        "label": "Mobile Food Preparer",
+        "total": 131
+      },
+      {
+        "assessed": 103,
+        "fail": 18,
+        "fail_rate": 17.475728,
+        "label": "Daycare (2 - 6 Years)",
+        "total": 117
+      },
+      {
+        "assessed": 84,
+        "fail": 11,
+        "fail_rate": 13.095238,
+        "label": "Catering",
+        "total": 114
+      },
+      {
+        "assessed": 71,
+        "fail": 19,
+        "fail_rate": 26.760563,
+        "label": "Liquor",
+        "total": 92
+      },
+      {
+        "assessed": 24,
+        "fail": 5,
+        "fail_rate": 20.833333,
+        "label": "",
+        "total": 84
+      },
+      {
+        "assessed": 59,
+        "fail": 8,
+        "fail_rate": 13.559322,
+        "label": "Hospital",
+        "total": 65
+      },
+      {
+        "assessed": 53,
+        "fail": 8,
+        "fail_rate": 15.09434,
+        "label": "Golden Diner",
+        "total": 53
+      },
+      {
+        "assessed": 50,
+        "fail": 2,
+        "fail_rate": 4.0,
+        "label": "Shared Kitchen User (Long Term)",
+        "total": 51
+      },
+      {
+        "assessed": 29,
+        "fail": 4,
+        "fail_rate": 13.793103,
+        "label": "Shared Kitchen",
+        "total": 34
+      }
+    ],
+    "fail": 3391,
+    "fail_rate": 21.11457,
+    "filters": {
+      "code": null,
+      "end_date": "2025-12-31",
+      "facility_type": "",
+      "inspection_type": "",
+      "min_count": 20,
+      "page": 1,
+      "page_size": 25,
+      "q": "",
+      "result": "",
+      "risk": "",
+      "start_date": "2025-01-01"
+    },
+    "group_count": 12202,
+    "monthly": [
+      {
+        "assessed": 1389,
+        "fail": 310,
+        "fail_rate": 22.318215,
+        "month": "2025-01",
+        "total": 1600
+      },
+      {
+        "assessed": 1308,
+        "fail": 281,
+        "fail_rate": 21.48318,
+        "month": "2025-02",
+        "total": 1506
+      },
+      {
+        "assessed": 1574,
+        "fail": 322,
+        "fail_rate": 20.457433,
+        "month": "2025-03",
+        "total": 1802
+      },
+      {
+        "assessed": 1626,
+        "fail": 305,
+        "fail_rate": 18.757688,
+        "month": "2025-04",
+        "total": 1876
+      },
+      {
+        "assessed": 1395,
+        "fail": 313,
+        "fail_rate": 22.437276,
+        "month": "2025-05",
+        "total": 1666
+      },
+      {
+        "assessed": 1228,
+        "fail": 252,
+        "fail_rate": 20.521173,
+        "month": "2025-06",
+        "total": 1475
+      },
+      {
+        "assessed": 1367,
+        "fail": 293,
+        "fail_rate": 21.433797,
+        "month": "2025-07",
+        "total": 1678
+      },
+      {
+        "assessed": 1226,
+        "fail": 283,
+        "fail_rate": 23.083197,
+        "month": "2025-08",
+        "total": 1498
+      },
+      {
+        "assessed": 1298,
+        "fail": 287,
+        "fail_rate": 22.11094,
+        "month": "2025-09",
+        "total": 1529
+      },
+      {
+        "assessed": 1402,
+        "fail": 316,
+        "fail_rate": 22.53923,
+        "month": "2025-10",
+        "total": 1740
+      },
+      {
+        "assessed": 1118,
+        "fail": 208,
+        "fail_rate": 18.604651,
+        "month": "2025-11",
+        "total": 1364
+      },
+      {
+        "assessed": 1129,
+        "fail": 221,
+        "fail_rate": 19.574845,
+        "month": "2025-12",
+        "total": 1471
+      }
+    ],
+    "other": 3145,
+    "outcomes": [
+      {
+        "count": 10388,
+        "result": "Pass"
+      },
+      {
+        "count": 3391,
+        "result": "Fail"
+      },
+      {
+        "count": 2281,
+        "result": "Pass w/ Conditions"
+      },
+      {
+        "count": 1415,
+        "result": "No Entry"
+      },
+      {
+        "count": 1284,
+        "result": "Out of Business"
+      },
+      {
+        "count": 444,
+        "result": "Not Ready"
+      },
+      {
+        "count": 2,
+        "result": "Business Not Located"
+      }
+    ],
+    "pass_count": 10388,
+    "risks": [
+      {
+        "assessed": 13187,
+        "fail": 2769,
+        "fail_rate": 20.997953,
+        "label": "Risk 1 (High)",
+        "total": 15546
+      },
+      {
+        "assessed": 2175,
+        "fail": 458,
+        "fail_rate": 21.057471,
+        "label": "Risk 2 (Medium)",
+        "total": 2710
+      },
+      {
+        "assessed": 698,
+        "fail": 164,
+        "fail_rate": 23.495702,
+        "label": "Risk 3 (Low)",
+        "total": 930
+      }
+    ],
+    "top_codes": [
+      {
+        "code": 55,
+        "fail_inspections": 2001,
+        "heading_variants": 1,
+        "inspection_count": 7276,
+        "occurrences": 10400,
+        "title": "PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN"
+      },
+      {
+        "code": 47,
+        "fail_inspections": 1062,
+        "heading_variants": 1,
+        "inspection_count": 3935,
+        "occurrences": 5092,
+        "title": "FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED"
+      },
+      {
+        "code": 49,
+        "fail_inspections": 1065,
+        "heading_variants": 1,
+        "inspection_count": 3608,
+        "occurrences": 3941,
+        "title": "NON-FOOD/FOOD CONTACT SURFACES CLEAN"
+      },
+      {
+        "code": 51,
+        "fail_inspections": 852,
+        "heading_variants": 1,
+        "inspection_count": 3053,
+        "occurrences": 3217,
+        "title": "PLUMBING INSTALLED; PROPER BACKFLOW DEVICES"
+      },
+      {
+        "code": 38,
+        "fail_inspections": 1613,
+        "heading_variants": 1,
+        "inspection_count": 2862,
+        "occurrences": 3320,
+        "title": "INSECTS, RODENTS, & ANIMALS NOT PRESENT"
+      },
+      {
+        "code": 10,
+        "fail_inspections": 1250,
+        "heading_variants": 1,
+        "inspection_count": 2634,
+        "occurrences": 3256,
+        "title": "ADEQUATE HANDWASHING SINKS PROPERLY SUPPLIED AND ACCESSIBLE"
+      },
+      {
+        "code": 56,
+        "fail_inspections": 700,
+        "heading_variants": 1,
+        "inspection_count": 2499,
+        "occurrences": 2814,
+        "title": "ADEQUATE VENTILATION & LIGHTING; DESIGNATED AREAS USED"
+      },
+      {
+        "code": 58,
+        "fail_inspections": 605,
+        "heading_variants": 1,
+        "inspection_count": 2106,
+        "occurrences": 2106,
+        "title": "ALLERGEN TRAINING AS REQUIRED"
+      },
+      {
+        "code": 39,
+        "fail_inspections": 530,
+        "heading_variants": 1,
+        "inspection_count": 1730,
+        "occurrences": 1840,
+        "title": "CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY"
+      },
+      {
+        "code": 57,
+        "fail_inspections": 579,
+        "heading_variants": 1,
+        "inspection_count": 1690,
+        "occurrences": 1690,
+        "title": "ALL FOOD EMPLOYEES HAVE FOOD HANDLER TRAINING"
+      }
+    ],
+    "total": 19205,
+    "with_violations": 13019
+  },
+  "quality": {
+    "blank_violation_rows": 6186,
+    "cohort_end": "2025-12-31",
+    "cohort_start": "2025-01-01",
+    "duplicate_code_occurrences": 6695,
+    "duplicate_event_candidate_groups": 9,
+    "foreign_key_errors": [],
+    "group_count": 12202,
+    "group_rule": "Positive integer license plus whitespace-collapsed uppercase address/city/state/ZIP; otherwise isolate by inspection ID.",
+    "imported_rows": 19205,
+    "integrity_ok": true,
+    "isolated_identity_rows": 52,
+    "missing_address_rows": 0,
+    "missing_facility_type_rows": 84,
+    "missing_license_rows": 52,
+    "missing_risk_rows": 6,
+    "parse_status_counts": [
+      {
+        "count": 6186,
+        "parse_status": "empty"
+      },
+      {
+        "count": 13019,
+        "parse_status": "parsed"
+      }
+    ],
+    "parsed_segments": 57012,
+    "source_rows": 19205,
+    "source_sha256": "b919041d39573eb2c28203682f6129b7d1fc5eef4baed92c64aded9cbe34a883",
+    "source_uncompressed_sha256": "7d524a642362659e1c19b065a8c6c4c4d7a54986671b46ad231da639e1e60bcd",
+    "unparsed_segments": 0,
+    "violation_code_count": 59,
+    "violation_segments": 57012
+  },
+  "report_version": 1,
+  "schema": [
+    {
+      "columns": [
+        {
+          "cid": 0,
+          "dflt_value": null,
+          "name": "key",
+          "notnull": 0,
+          "pk": 1,
+          "type": "TEXT"
+        },
+        {
+          "cid": 1,
+          "dflt_value": null,
+          "name": "value",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        }
+      ],
+      "count": 10,
+      "foreign_keys": [],
+      "name": "snapshot"
+    },
+    {
+      "columns": [
+        {
+          "cid": 0,
+          "dflt_value": null,
+          "name": "group_id",
+          "notnull": 0,
+          "pk": 1,
+          "type": "TEXT"
+        },
+        {
+          "cid": 1,
+          "dflt_value": null,
+          "name": "license",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 2,
+          "dflt_value": null,
+          "name": "address",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 3,
+          "dflt_value": null,
+          "name": "city",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 4,
+          "dflt_value": null,
+          "name": "state",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 5,
+          "dflt_value": null,
+          "name": "zip",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 6,
+          "dflt_value": null,
+          "name": "identity_method",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        }
+      ],
+      "count": 12202,
+      "foreign_keys": [],
+      "name": "establishment_groups"
+    },
+    {
+      "columns": [
+        {
+          "cid": 0,
+          "dflt_value": null,
+          "name": "inspection_id",
+          "notnull": 0,
+          "pk": 1,
+          "type": "INTEGER"
+        },
+        {
+          "cid": 1,
+          "dflt_value": null,
+          "name": "group_id",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 2,
+          "dflt_value": null,
+          "name": "inspection_date",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 3,
+          "dflt_value": null,
+          "name": "dba_name",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 4,
+          "dflt_value": null,
+          "name": "aka_name",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 5,
+          "dflt_value": null,
+          "name": "facility_type",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 6,
+          "dflt_value": null,
+          "name": "risk",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 7,
+          "dflt_value": null,
+          "name": "inspection_type",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 8,
+          "dflt_value": null,
+          "name": "result",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 9,
+          "dflt_value": null,
+          "name": "raw_json",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 10,
+          "dflt_value": null,
+          "name": "raw_violations",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 11,
+          "dflt_value": null,
+          "name": "parse_status",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        }
+      ],
+      "count": 19205,
+      "foreign_keys": [
+        {
+          "from": "group_id",
+          "id": 0,
+          "match": "NONE",
+          "on_delete": "NO ACTION",
+          "on_update": "NO ACTION",
+          "seq": 0,
+          "table": "establishment_groups",
+          "to": "group_id"
+        }
+      ],
+      "name": "inspections"
+    },
+    {
+      "columns": [
+        {
+          "cid": 0,
+          "dflt_value": null,
+          "name": "code",
+          "notnull": 0,
+          "pk": 1,
+          "type": "INTEGER"
+        },
+        {
+          "cid": 1,
+          "dflt_value": null,
+          "name": "title",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        }
+      ],
+      "count": 59,
+      "foreign_keys": [],
+      "name": "violation_codes"
+    },
+    {
+      "columns": [
+        {
+          "cid": 0,
+          "dflt_value": null,
+          "name": "inspection_id",
+          "notnull": 1,
+          "pk": 1,
+          "type": "INTEGER"
+        },
+        {
+          "cid": 1,
+          "dflt_value": null,
+          "name": "ordinal",
+          "notnull": 1,
+          "pk": 2,
+          "type": "INTEGER"
+        },
+        {
+          "cid": 2,
+          "dflt_value": null,
+          "name": "code",
+          "notnull": 0,
+          "pk": 0,
+          "type": "INTEGER"
+        },
+        {
+          "cid": 3,
+          "dflt_value": null,
+          "name": "heading",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 4,
+          "dflt_value": null,
+          "name": "comment",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 5,
+          "dflt_value": null,
+          "name": "raw_segment",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        },
+        {
+          "cid": 6,
+          "dflt_value": null,
+          "name": "parse_status",
+          "notnull": 1,
+          "pk": 0,
+          "type": "TEXT"
+        }
+      ],
+      "count": 57012,
+      "foreign_keys": [
+        {
+          "from": "code",
+          "id": 0,
+          "match": "NONE",
+          "on_delete": "NO ACTION",
+          "on_update": "NO ACTION",
+          "seq": 0,
+          "table": "violation_codes",
+          "to": "code"
+        },
+        {
+          "from": "inspection_id",
+          "id": 1,
+          "match": "NONE",
+          "on_delete": "NO ACTION",
+          "on_update": "NO ACTION",
+          "seq": 0,
+          "table": "inspections",
+          "to": "inspection_id"
+        }
+      ],
+      "name": "inspection_violations"
+    }
+  ],
+  "source": {
+    "compressed_sha256": "b919041d39573eb2c28203682f6129b7d1fc5eef4baed92c64aded9cbe34a883",
+    "dataset_id": "4ijn-s7e5",
+    "file": "data/inspections.json.gz",
+    "publisher": "City of Chicago, Department of Public Health",
+    "uncompressed_sha256": "7d524a642362659e1c19b065a8c6c4c4d7a54986671b46ad231da639e1e60bcd"
+  },
+  "source_trace": {
+    "inspection_date": "2025-01-02",
+    "inspection_id": 2609901,
+    "note": "This historical event is not a statement about current establishment conditions.",
+    "result": "Out of Business",
+    "selection": "Smallest source inspection ID in the captured cohort; not selected by result",
+    "source_record_preserved": true,
+    "source_url": "https://data.cityofchicago.org/resource/4ijn-s7e5.json?inspection_id=2609901",
+    "violation_occurrences": 0
+  },
+  "verification": {
+    "checks": [
+      {
+        "name": "Every captured source event is imported",
+        "observed": 19205,
+        "passed": true
+      },
+      {
+        "name": "Source event identifiers are unique",
+        "passed": true
+      },
+      {
+        "name": "Assessed denominator uses exactly the three stated outcomes",
+        "observed": 16060,
+        "passed": true
+      },
+      {
+        "name": "Failure count matches original source outcomes",
+        "observed": 3391,
+        "passed": true
+      },
+      {
+        "name": "Pass count matches original source outcomes",
+        "passed": true
+      },
+      {
+        "name": "Conditional pass count matches original source outcomes",
+        "passed": true
+      },
+      {
+        "name": "All outcomes reconcile without discarding non-assessed events",
+        "passed": true
+      },
+      {
+        "name": "Reported failure rate uses the assessed denominator",
+        "passed": true
+      },
+      {
+        "name": "Monthly event counts reproduce original source dates",
+        "passed": true
+      },
+      {
+        "name": "Monthly assessment denominators reconcile with the full cohort",
+        "passed": true
+      },
+      {
+        "name": "Foreign-key and database integrity checks pass",
+        "passed": true
+      },
+      {
+        "name": "Imported violation segments partition into parsed and unparsed rows",
+        "passed": true
+      },
+      {
+        "name": "Every nonblank pipe-separated source segment is retained",
+        "observed": 57012,
+        "passed": true
+      },
+      {
+        "name": "Distinct inspection IDs survive the violation join",
+        "passed": true
+      },
+      {
+        "name": "Every imported event preserves its exact captured source record",
+        "passed": true
+      },
+      {
+        "name": "Per-code analysis counts distinct inspections and retains occurrences",
+        "passed": true
+      },
+      {
+        "name": "Coded-occurrence counts agree across independent queries",
+        "passed": true
+      },
+      {
+        "name": "Inspections with coded violations agree across independent queries",
+        "passed": true
+      },
+      {
+        "name": "An inspection detail retains its exact captured source record",
+        "passed": true
+      },
+      {
+        "name": "A violation filter returns distinct matching events",
+        "passed": true
+      }
+    ],
+    "failed": 0,
+    "passed": 20
+  },
+  "violation_analysis": {
+    "filters": {
+      "code": null,
+      "end_date": "2025-12-31",
+      "facility_type": "",
+      "inspection_type": "",
+      "min_count": 20,
+      "page": 1,
+      "page_size": 25,
+      "q": "",
+      "result": "",
+      "risk": "",
+      "start_date": "2025-01-01"
+    },
+    "rows": [
+      {
+        "code": 55,
+        "fail_inspections": 2001,
+        "heading_variants": 1,
+        "inspection_count": 7276,
+        "occurrences": 10400,
+        "title": "PHYSICAL FACILITIES INSTALLED, MAINTAINED & CLEAN"
+      },
+      {
+        "code": 47,
+        "fail_inspections": 1062,
+        "heading_variants": 1,
+        "inspection_count": 3935,
+        "occurrences": 5092,
+        "title": "FOOD & NON-FOOD CONTACT SURFACES CLEANABLE, PROPERLY DESIGNED, CONSTRUCTED & USED"
+      },
+      {
+        "code": 49,
+        "fail_inspections": 1065,
+        "heading_variants": 1,
+        "inspection_count": 3608,
+        "occurrences": 3941,
+        "title": "NON-FOOD/FOOD CONTACT SURFACES CLEAN"
+      },
+      {
+        "code": 51,
+        "fail_inspections": 852,
+        "heading_variants": 1,
+        "inspection_count": 3053,
+        "occurrences": 3217,
+        "title": "PLUMBING INSTALLED; PROPER BACKFLOW DEVICES"
+      },
+      {
+        "code": 38,
+        "fail_inspections": 1613,
+        "heading_variants": 1,
+        "inspection_count": 2862,
+        "occurrences": 3320,
+        "title": "INSECTS, RODENTS, & ANIMALS NOT PRESENT"
+      },
+      {
+        "code": 10,
+        "fail_inspections": 1250,
+        "heading_variants": 1,
+        "inspection_count": 2634,
+        "occurrences": 3256,
+        "title": "ADEQUATE HANDWASHING SINKS PROPERLY SUPPLIED AND ACCESSIBLE"
+      },
+      {
+        "code": 56,
+        "fail_inspections": 700,
+        "heading_variants": 1,
+        "inspection_count": 2499,
+        "occurrences": 2814,
+        "title": "ADEQUATE VENTILATION & LIGHTING; DESIGNATED AREAS USED"
+      },
+      {
+        "code": 58,
+        "fail_inspections": 605,
+        "heading_variants": 1,
+        "inspection_count": 2106,
+        "occurrences": 2106,
+        "title": "ALLERGEN TRAINING AS REQUIRED"
+      },
+      {
+        "code": 39,
+        "fail_inspections": 530,
+        "heading_variants": 1,
+        "inspection_count": 1730,
+        "occurrences": 1840,
+        "title": "CONTAMINATION PREVENTED DURING FOOD PREPARATION, STORAGE & DISPLAY"
+      },
+      {
+        "code": 57,
+        "fail_inspections": 579,
+        "heading_variants": 1,
+        "inspection_count": 1690,
+        "occurrences": 1690,
+        "title": "ALL FOOD EMPLOYEES HAVE FOOD HANDLER TRAINING"
+      },
+      {
+        "code": 53,
+        "fail_inspections": 542,
+        "heading_variants": 1,
+        "inspection_count": 1642,
+        "occurrences": 1747,
+        "title": "TOILET FACILITIES: PROPERLY CONSTRUCTED, SUPPLIED, & CLEANED"
+      },
+      {
+        "code": 37,
+        "fail_inspections": 549,
+        "heading_variants": 1,
+        "inspection_count": 1635,
+        "occurrences": 1681,
+        "title": "FOOD PROPERLY LABELED; ORIGINAL CONTAINER"
+      },
+      {
+        "code": 2,
+        "fail_inspections": 644,
+        "heading_variants": 1,
+        "inspection_count": 1389,
+        "occurrences": 1390,
+        "title": "CITY OF CHICAGO FOOD SERVICE SANITATION CERTIFICATE"
+      },
+      {
+        "code": 16,
+        "fail_inspections": 637,
+        "heading_variants": 1,
+        "inspection_count": 1337,
+        "occurrences": 1424,
+        "title": "FOOD-CONTACT SURFACES: CLEANED & SANITIZED"
+      },
+      {
+        "code": 36,
+        "fail_inspections": 399,
+        "heading_variants": 1,
+        "inspection_count": 977,
+        "occurrences": 999,
+        "title": "THERMOMETERS PROVIDED & ACCURATE"
+      },
+      {
+        "code": 48,
+        "fail_inspections": 655,
+        "heading_variants": 1,
+        "inspection_count": 935,
+        "occurrences": 1005,
+        "title": "WAREWASHING FACILITIES: INSTALLED, MAINTAINED & USED; TEST STRIPS"
+      },
+      {
+        "code": 41,
+        "fail_inspections": 284,
+        "heading_variants": 1,
+        "inspection_count": 910,
+        "occurrences": 911,
+        "title": "WIPING CLOTHS: PROPERLY USED & STORED"
+      },
+      {
+        "code": 22,
+        "fail_inspections": 409,
+        "heading_variants": 1,
+        "inspection_count": 869,
+        "occurrences": 872,
+        "title": "PROPER COLD HOLDING TEMPERATURES"
+      },
+      {
+        "code": 60,
+        "fail_inspections": 681,
+        "heading_variants": 1,
+        "inspection_count": 811,
+        "occurrences": 812,
+        "title": "PREVIOUS CORE VIOLATION CORRECTED"
+      },
+      {
+        "code": 54,
+        "fail_inspections": 463,
+        "heading_variants": 1,
+        "inspection_count": 788,
+        "occurrences": 814,
+        "title": "GARBAGE & REFUSE PROPERLY DISPOSED; FACILITIES MAINTAINED"
+      },
+      {
+        "code": 43,
+        "fail_inspections": 237,
+        "heading_variants": 1,
+        "inspection_count": 775,
+        "occurrences": 782,
+        "title": "IN-USE UTENSILS: PROPERLY STORED"
+      },
+      {
+        "code": 40,
+        "fail_inspections": 249,
+        "heading_variants": 1,
+        "inspection_count": 772,
+        "occurrences": 778,
+        "title": "PERSONAL CLEANLINESS"
+      },
+      {
+        "code": 1,
+        "fail_inspections": 351,
+        "heading_variants": 1,
+        "inspection_count": 668,
+        "occurrences": 668,
+        "title": "PERSON IN CHARGE PRESENT, DEMONSTRATES KNOWLEDGE, AND PERFORMS DUTIES"
+      },
+      {
+        "code": 45,
+        "fail_inspections": 204,
+        "heading_variants": 1,
+        "inspection_count": 644,
+        "occurrences": 650,
+        "title": "SINGLE-USE/SINGLE-SERVICE ARTICLES: PROPERLY STORED & USED"
+      },
+      {
+        "code": 33,
+        "fail_inspections": 326,
+        "heading_variants": 1,
+        "inspection_count": 632,
+        "occurrences": 633,
+        "title": "PROPER COOLING METHODS USED; ADEQUATE EQUIPMENT FOR TEMPERATURE CONTROL"
+      },
+      {
+        "code": 44,
+        "fail_inspections": 184,
+        "heading_variants": 1,
+        "inspection_count": 574,
+        "occurrences": 583,
+        "title": "UTENSILS, EQUIPMENT & LINENS: PROPERLY STORED, DRIED, & HANDLED"
+      },
+      {
+        "code": 3,
+        "fail_inspections": 317,
+        "heading_variants": 1,
+        "inspection_count": 567,
+        "occurrences": 567,
+        "title": "MANAGEMENT, FOOD EMPLOYEE AND CONDITIONAL EMPLOYEE; KNOWLEDGE, RESPONSIBILITIES AND REPORTING"
+      },
+      {
+        "code": 5,
+        "fail_inspections": 275,
+        "heading_variants": 1,
+        "inspection_count": 475,
+        "occurrences": 475,
+        "title": "PROCEDURES FOR RESPONDING TO VOMITING AND DIARRHEAL EVENTS"
+      },
+      {
+        "code": 25,
+        "fail_inspections": 196,
+        "heading_variants": 1,
+        "inspection_count": 224,
+        "occurrences": 224,
+        "title": "CONSUMER ADVISORY PROVIDED FOR RAW/UNDERCOOKED FOOD"
+      },
+      {
+        "code": 59,
+        "fail_inspections": 190,
+        "heading_variants": 1,
+        "inspection_count": 214,
+        "occurrences": 214,
+        "title": "PREVIOUS PRIORITY FOUNDATION VIOLATION CORRECTED"
+      },
+      {
+        "code": 52,
+        "fail_inspections": 106,
+        "heading_variants": 1,
+        "inspection_count": 210,
+        "occurrences": 214,
+        "title": "SEWAGE & WASTE WATER PROPERLY DISPOSED"
+      },
+      {
+        "code": 23,
+        "fail_inspections": 121,
+        "heading_variants": 1,
+        "inspection_count": 207,
+        "occurrences": 208,
+        "title": "PROPER DATE MARKING AND DISPOSITION"
+      },
+      {
+        "code": 61,
+        "fail_inspections": 100,
+        "heading_variants": 1,
+        "inspection_count": 187,
+        "occurrences": 187,
+        "title": "SUMMARY REPORT DISPLAYED AND VISIBLE TO THE PUBLIC"
+      },
+      {
+        "code": 21,
+        "fail_inspections": 96,
+        "heading_variants": 1,
+        "inspection_count": 185,
+        "occurrences": 185,
+        "title": "PROPER HOT HOLDING TEMPERATURES"
+      },
+      {
+        "code": 35,
+        "fail_inspections": 43,
+        "heading_variants": 1,
+        "inspection_count": 181,
+        "occurrences": 182,
+        "title": "APPROVED THAWING METHODS USED"
+      },
+      {
+        "code": 50,
+        "fail_inspections": 134,
+        "heading_variants": 1,
+        "inspection_count": 169,
+        "occurrences": 169,
+        "title": "HOT & COLD WATER AVAILABLE; ADEQUATE PRESSURE"
+      },
+      {
+        "code": 6,
+        "fail_inspections": 45,
+        "heading_variants": 1,
+        "inspection_count": 135,
+        "occurrences": 135,
+        "title": "PROPER EATING, TASTING, DRINKING, OR TOBACCO USE"
+      },
+      {
+        "code": 8,
+        "fail_inspections": 69,
+        "heading_variants": 1,
+        "inspection_count": 129,
+        "occurrences": 137,
+        "title": "HANDS CLEAN & PROPERLY WASHED"
+      },
+      {
+        "code": 29,
+        "fail_inspections": 65,
+        "heading_variants": 1,
+        "inspection_count": 115,
+        "occurrences": 116,
+        "title": "COMPLIANCE WITH VARIANCE/SPECIALIZED PROCESS/HACCP"
+      },
+      {
+        "code": 14,
+        "fail_inspections": 53,
+        "heading_variants": 1,
+        "inspection_count": 87,
+        "occurrences": 90,
+        "title": "REQUIRED RECORDS AVAILABLE: SHELLSTOCK TAGS, PARASITE DESTRUCTION"
+      },
+      {
+        "code": 32,
+        "fail_inspections": 47,
+        "heading_variants": 1,
+        "inspection_count": 87,
+        "occurrences": 88,
+        "title": "VARIANCE OBTAINED FOR SPECIALIZED PROCESSING METHODS"
+      },
+      {
+        "code": 28,
+        "fail_inspections": 40,
+        "heading_variants": 1,
+        "inspection_count": 71,
+        "occurrences": 72,
+        "title": "TOXIC SUBSTANCES PROPERLY IDENTIFIED, STORED, & USED"
+      },
+      {
+        "code": 9,
+        "fail_inspections": 32,
+        "heading_variants": 1,
+        "inspection_count": 60,
+        "occurrences": 60,
+        "title": "NO BARE HAND CONTACT WITH RTE FOOD OR A PRE-APPROVED ALTERNATIVE PROCEDURE PROPERLY ALLOWED"
+      },
+      {
+        "code": 15,
+        "fail_inspections": 36,
+        "heading_variants": 1,
+        "inspection_count": 54,
+        "occurrences": 55,
+        "title": "FOOD SEPARATED AND PROTECTED"
+      },
+      {
+        "code": 46,
+        "fail_inspections": 26,
+        "heading_variants": 1,
+        "inspection_count": 50,
+        "occurrences": 50,
+        "title": "GLOVES USED PROPERLY"
+      },
+      {
+        "code": 62,
+        "fail_inspections": 19,
+        "heading_variants": 1,
+        "inspection_count": 36,
+        "occurrences": 36,
+        "title": "COMPLIANCE WITH CLEAN INDOOR AIR ORDINANCE"
+      },
+      {
+        "code": 13,
+        "fail_inspections": 20,
+        "heading_variants": 1,
+        "inspection_count": 33,
+        "occurrences": 33,
+        "title": "FOOD IN GOOD CONDITION, SAFE, & UNADULTERATED"
+      },
+      {
+        "code": 64,
+        "fail_inspections": 6,
+        "heading_variants": 1,
+        "inspection_count": 20,
+        "occurrences": 20,
+        "title": "MISCELLANEOUS / PUBLIC HEALTH ORDERS"
+      },
+      {
+        "code": 11,
+        "fail_inspections": 10,
+        "heading_variants": 1,
+        "inspection_count": 19,
+        "occurrences": 19,
+        "title": "FOOD OBTAINED FROM APPROVED SOURCE"
+      },
+      {
+        "code": 20,
+        "fail_inspections": 5,
+        "heading_variants": 1,
+        "inspection_count": 17,
+        "occurrences": 17,
+        "title": "PROPER COOLING TIME AND TEMPERATURE"
+      },
+      {
+        "code": 24,
+        "fail_inspections": 6,
+        "heading_variants": 1,
+        "inspection_count": 11,
+        "occurrences": 11,
+        "title": "TIME AS A PUBLIC HEALTH CONTROL; PROCEDURES & RECORDS"
+      },
+      {
+        "code": 19,
+        "fail_inspections": 6,
+        "heading_variants": 1,
+        "inspection_count": 8,
+        "occurrences": 8,
+        "title": "PROPER REHEATING PROCEDURES FOR HOT HOLDING"
+      },
+      {
+        "code": 63,
+        "fail_inspections": 2,
+        "heading_variants": 1,
+        "inspection_count": 5,
+        "occurrences": 5,
+        "title": "REMOVAL OF SUSPENSION SIGN"
+      },
+      {
+        "code": 12,
+        "fail_inspections": 2,
+        "heading_variants": 1,
+        "inspection_count": 4,
+        "occurrences": 4,
+        "title": "FOOD RECEIVED AT PROPER TEMPERATURE"
+      },
+      {
+        "code": 42,
+        "fail_inspections": 2,
+        "heading_variants": 1,
+        "inspection_count": 2,
+        "occurrences": 2,
+        "title": "WASHING FRUITS & VEGETABLES"
+      },
+      {
+        "code": 7,
+        "fail_inspections": 0,
+        "heading_variants": 1,
+        "inspection_count": 1,
+        "occurrences": 1,
+        "title": "NO DISCHARGE FROM EYES, NOSE, AND MOUTH"
+      },
+      {
+        "code": 17,
+        "fail_inspections": 0,
+        "heading_variants": 1,
+        "inspection_count": 1,
+        "occurrences": 1,
+        "title": "PROPER DISPOSITION OF RETURNED, PREVIOUSLY SERVED, RECONDITIONED & UNSAFE FOOD"
+      },
+      {
+        "code": 27,
+        "fail_inspections": 0,
+        "heading_variants": 1,
+        "inspection_count": 1,
+        "occurrences": 1,
+        "title": "FOOD ADDITIVES: APPROVED AND PROPERLY USED"
+      },
+      {
+        "code": 34,
+        "fail_inspections": 0,
+        "heading_variants": 1,
+        "inspection_count": 1,
+        "occurrences": 1,
+        "title": "PLANT FOOD PROPERLY COOKED FOR HOT HOLDING"
+      }
+    ],
+    "total_inspections": 19205,
+    "unparsed_segments": 0,
+    "with_coded_violations": 13019
+  }
+}
