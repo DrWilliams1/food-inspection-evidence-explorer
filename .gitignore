@@ -1,0 +1,16 @@
+.local/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+refreshed_data/
+.DS_Store
+Thumbs.db
